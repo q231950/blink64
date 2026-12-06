@@ -1,5 +1,9 @@
 # Party w/ atmega168 🥳
 
+This is the firmware part of blink64. Run all commands below from this `firmware/` directory;
+the `rust-toolchain` and `.cargo/config.toml` here only apply inside it, and the `target/`
+paths are relative to it. The host program that sends bitmaps lives in `../navigator/`.
+
 ## Prerequisites
 
 ```
